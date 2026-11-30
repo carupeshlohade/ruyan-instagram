@@ -77,8 +77,7 @@ def main():
         try:
             cc = api("GET", row["posted_media_id"], {"fields": "comments_count"}).get("comments_count")
         except Exception as e: cc = f"err {str(e)[:120]}"
-        print(f"watch {row['id']} kw={kw} comments_count={cc} api_returned={len(res.get('data', []))}",
-              [(x.get("username", "?"), x.get("text", "")[:40]) for x in res.get("data", [])][:10])
+        print(f"watch {row['id']} kw={kw} comments_count={cc} api_returned={len(res.get('data', []))}")
         for c in res.get("data", []):
             if c["id"] in done or c.get("username") == me: continue
             if not re.search(rf"\b{kw}\b", c.get("text", ""), re.I): continue
@@ -97,6 +96,6 @@ def main():
     if new:
         with open(LOG, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS); w.writeheader(); w.writerows(done.values())
-    print("handled:", len(new), [(r["username"], r["dm"]) for r in new])
+    print("handled:", len(new), [r["dm"] for r in new])
 
 if __name__ == "__main__": main()
