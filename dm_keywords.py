@@ -74,6 +74,11 @@ def main():
             if now - dt.datetime.fromisoformat(row["posted_at"]) > dt.timedelta(days=14): continue
         except Exception: pass
         res = api("GET", f"{row['posted_media_id']}/comments", {"fields": "id,text,username,timestamp", "limit": "100"})
+        try:
+            cc = api("GET", row["posted_media_id"], {"fields": "comments_count"}).get("comments_count")
+        except Exception as e: cc = f"err {str(e)[:120]}"
+        print(f"watch {row['id']} kw={kw} comments_count={cc} api_returned={len(res.get('data', []))}",
+              [(x.get("username", "?"), x.get("text", "")[:40]) for x in res.get("data", [])][:10])
         for c in res.get("data", []):
             if c["id"] in done or c.get("username") == me: continue
             if not re.search(rf"\b{kw}\b", c.get("text", ""), re.I): continue
