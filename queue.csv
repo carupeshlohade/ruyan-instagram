@@ -1592,8 +1592,8 @@ Commerce ya CA ki padhai karne wale dost ko bhejo.
 
 (Made with AI. Simple example, general information.)
 
-#ForwardCharge #GST #BusinessKiBhasha #GSTIndia #CommerceStudents #RuyanCorporateServices",approved,,,,yes
-2027-01-02-story-reel-forwardcharge,2027-01-02,19:40,Story,2027-01-02-reel-forwardcharge-story.jpg,,approved,,,,
+#ForwardCharge #GST #BusinessKiBhasha #GSTIndia #CommerceStudents #RuyanCorporateServices",failed,,,"Graph API 400: {""error"":{""message"":""Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."",""code"":190,""type"":""OAuthException"",""error_subcode"":460,""fbtrace_id"":""A3Rm1O7KZxEqYF6Hsnp76Bz""}}",yes
+2027-01-02-story-reel-forwardcharge,2027-01-02,19:40,Story,2027-01-02-reel-forwardcharge-story.jpg,,failed,,,"Graph API 400: {""error"":{""message"":""Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."",""code"":190,""type"":""OAuthException"",""error_subcode"":460,""fbtrace_id"":""Ac_MBpQgKR4550LYK_xeZWe""}}",
 2027-01-03-reel-rcm,2027-01-03,19:30,Reel,2027-01-03-reel-rcm.mp4,"Vakeel ki fees ₹10,000. Bill mein GST nahi. Toh ₹1,800 kaun bharega? 🤯
 
 Aap! Kuch services mein GST seller nahi, buyer khud sarkar ko bharta hai, cash ledger se. Yahi hai Reverse Charge, yaani RCM ✅
